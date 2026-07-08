@@ -47,6 +47,10 @@ app.*.map.json
 # Environment variables (contains API keys and service account secrets)
 .env
 
+# Node modules
+node_modules/
+**/node_modules/
+
 
 
 # Keystore and signing credentials (NEVER commit)
