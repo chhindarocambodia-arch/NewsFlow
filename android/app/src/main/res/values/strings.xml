@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NewsFlow</string>
+    <string name="facebook_app_id">1435243025032456</string>
+    <string name="facebook_client_token">073983cab3897e84570c9980010a6648</string>
+</resources>

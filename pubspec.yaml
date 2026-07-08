@@ -1,0 +1,80 @@
+name: newsflow
+description: "NewsFlow - AI-Powered Modern News Application"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.4.0
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+  google_sign_in: ^6.3.0
+  firebase_messaging: ^15.2.4
+  firebase_storage: ^12.4.4
+  flutter_facebook_auth: ^7.1.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  cached_network_image: ^3.4.1
+  go_router: ^14.8.1
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.4
+  intl: ^0.20.2
+  flutter_dotenv: ^5.2.1
+  connectivity_plus: ^6.1.2
+  shimmer: ^3.0.0
+  image_picker: ^1.1.2
+  flutter_animate: ^4.5.2
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.17
+  timeago: ^3.7.0
+  flutter_local_notifications: ^18.0.1
+  flutter_tts: ^4.2.2
+  dart_jsonwebtoken: ^3.4.1
+  pointycastle: ^4.0.0
+  http: ^1.6.0
+  crypto: ^3.0.7
+  googleapis_auth: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.5
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#4F46E5"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+
+flutter_native_splash:
+  color: "#4F46E5"
+  image: "assets/images/app_icon.png"
+  android: true
+  ios: true
+  web: true
+  android_gravity: center
+  ios_content_mode: center
+  web_image_mode: center
+  color_dark: "#0B0B1A"
+  fullscreen: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/

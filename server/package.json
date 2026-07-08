@@ -1,0 +1,15 @@
+{
+  "name": "newsflow-server",
+  "version": "1.0.0",
+  "description": "Push notification server for NewsFlow",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^8.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "firebase-admin": "^11.11.0"
+  }
+}

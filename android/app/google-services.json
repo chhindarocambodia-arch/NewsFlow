@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750742890448",
+    "project_id": "newsflow-907ce",
+    "storage_bucket": "newsflow-907ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750742890448:android:9e7aea96a76e077537fbd5",
+        "android_client_info": {
+          "package_name": "com.newsflow.newsflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIJ1idA8twNde4Ix5lpGb_8Cn8KRIq3e4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
