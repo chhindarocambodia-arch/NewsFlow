@@ -47,9 +47,7 @@ app.*.map.json
 # Environment variables (contains API keys and service account secrets)
 .env
 
-# Node.js dependencies (push server + Firebase functions)
-server/node_modules/
-functions/node_modules/
+
 
 # Keystore and signing credentials (NEVER commit)
 /android/key.properties
